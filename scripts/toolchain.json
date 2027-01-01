@@ -1,0 +1,12 @@
+{
+  "electron": {
+    "version": "45.8.3",
+    "url": "https://github.com/electron/electron/releases/download/v45.8.3/electron-v45.8.3-win32-x64.zip",
+    "sha256": "ecd177071a451c969516cc945187ea1c9dcd5c95804c852081e8d36a994c7600"
+  },
+  "nsis": {
+    "version": "3.13",
+    "url": "https://github.com/tauri-apps/binary-releases/releases/download/nsis-3.13/nsis-3.13.zip",
+    "sha256": "ba63dffc4410ee89193e1cb5a41989991bd77c61068da17e3156d136b7b0b3d8"
+  }
+}

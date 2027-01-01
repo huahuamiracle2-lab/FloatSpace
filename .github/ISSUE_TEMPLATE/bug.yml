@@ -1,0 +1,34 @@
+name: 问题反馈
+description: 报告启动、显示、剪取或交互问题
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: 请勿粘贴聊天记录、个人桌面截图、访问令牌或带用户名的完整路径。安全问题见 SECURITY.md。
+  - type: input
+    id: version
+    attributes:
+      label: FloatSpace 版本与安装方式
+      placeholder: v0.9.8，免安装版
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows 版本、缩放比例及显示器数量
+      placeholder: Windows 11 x64，125%，两台显示器
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请说明使用了哪种剪取方式，来源窗口是否最小化，操作顺序是什么。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 预期效果和实际效果
+    validations:
+      required: true

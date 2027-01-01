@@ -1,0 +1,18 @@
+name: 功能建议
+description: 说明你希望改善的操作
+title: "[建议] "
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景
+      description: 你平时怎么操作，在哪一步遇到困难？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的交互
+      description: 可以补充一个例子。请先遮挡截图中的个人信息。
+    validations:
+      required: true

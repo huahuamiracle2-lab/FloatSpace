@@ -1,0 +1,21 @@
+{
+  "name": "floatspace",
+  "productName": "FloatSpace",
+  "description": "Windows 桌面实时剪取、悬浮窗与灵动岛",
+  "version": "0.9.8",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "check": "node scripts/check.cjs",
+    "build": "pwsh -NoProfile -File scripts/build.ps1",
+    "release": "pwsh -NoProfile -File scripts/release.ps1",
+    "test": "pwsh -NoProfile -File tests/smoke.ps1"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "koffi": "2.14.1",
+    "ws": "8.23.4"
+  }
+}

@@ -1,0 +1,47 @@
+# Local builds, downloads and package caches
+/node_modules/
+**/node_modules/
+/.cache/
+/build/
+/dist/
+/test-results/
+*.exe
+*.dll
+*.msi
+*.pdb
+*.node
+*.zip
+*.7z
+*.asar
+*.pak
+
+# User data and credentials
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
+*.sqlite*
+*.db
+*.log
+resident.json
+*.local.json
+*.user
+*.suo
+.vs/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Course submissions and non-distribution files
+/版本备份/
+/Windows预览/
+/设计预览/
+/图标/
+*.docx
+*.pdf
+me.jpg
